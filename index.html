@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Personal webpage - Chukwuma Henry</title>
+  </head>
+  <body>
+    <main>
+      <!-- Personal Information Section -->
+      <section>
+        <h2>Personal Information</h2>
+
+        <article>
+          <p><strong>Name</strong> : Chukwuma Henry Ikechukwu</p>
+          <p><strong>Hobbies</strong> : Coding, Basketball, Traveling, Video games</p>
+          <p><strong>Favorite music</strong> : songs from Odumodublvck & John Legend</p>
+          <p>
+            My enthusiasm for <mark>Frontend Web Development</mark> comes from a desire
+            to build interactive, user-friendly, and visually attractive digital
+            products that provide practical solutions.
+          </p>
+
+          <!-- Image with Figure -->
+          <figure>
+            <img
+              src="Henry - Gym rat.jpg"
+              alt="A photo representing Henry"
+              width="50%"
+            />
+            <figcaption>
+              This photo represents my journey of growth.
+            </figcaption>
+          </figure>
+        </article>
+
+        <!-- Video -->
+        <aside>
+          <h3>Favorite Video</h2>
+          <figure>
+            <figcaption>GYM RAT 💪💯</figcaption>
+            <video height="600" controls>
+            <source
+              src="Henry - gymrat.mp4"
+              type="video/mp4"
+            />
+            Your browser does not support this video format.
+          </video>
+          </figure>
+        </aside>
+
+        <!-- Audio -->
+        <aside>
+          <h3>My Favorite Music</h3>
+          <audio controls>
+            <source
+              src="ODUMODUBLVCK-COMMEND-(JustNaija.com).mp3"
+              type="audio/mp3"
+            />
+            Your browser does not support this audio format.
+          </audio>
+        </aside>
+
+        <!-- Details/Summary -->
+        <details>
+          <summary>More About Me</summary>
+          <p>
+            I am a dedicated and enthusiastic individual with a passion for
+            technology and innovation. I thrive in dynamic environments where I
+            can apply my skills to solve complex problems and contribute to
+            impactful projects.
+          </p>
+
+          <details>
+            <summary>🧠 What's something you're learning right now?</summary>
+            <p>I'm currently learning how to juggle (badly) and how to speak a bit of Japanese (also badly). Progress, not perfection!</p>
+          </details>
+        </details>
+      </section>
+
+      <!-- Google Map -->
+      <section>
+        <h2>City of Abuja, Nigeria</h2>
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d126093.84171708954!2d7.367293798138171!3d9.02424678237464!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x104e745f4cd62fd9%3A0x53bd17b4a20ea12b!2sAbuja%2C%20Federal%20Capital%20Territory!5e0!3m2!1sen!2sng!4v1759681833357!5m2!1sen!2sng" width="100%" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+      </section>
+
+        <!-- Contact Form Section -->
+      <section>
+        <h2>Contact Form</h2>
+        <form>
+          <div>
+            <label for="name">Name:</label>
+            <input type="text" id="name" name="name" placeholder="Your name" required/>
+          </div><br>
+
+          <div>
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" placeholder="example@gmail.com" required/>
+          </div><br>
+
+          <div>
+            <label for="phone">Phone Number:</label>
+            <input type="tel" id="phone" name="phone" placeholder="+234-XXX-XXXXXXX" required/>
+          </div><br>
+
+          <div>
+            <label for="gender">Gender:</label>
+
+            <input type="radio" id="female" name="gender" value="female" required/>
+            <label for="female">Female</label>
+
+            <input type="radio" id="male" name="gender" value="male" />
+            <label for="male">Male</label>
+
+            <input type="radio" id="other" name="gender" value="other" />
+            <label for="other">Others</label>
+          </div><br>
+
+          <div>
+            <label for="country">Country:</label>
+            <select id="country" name="country">
+              <option value="nigeria">Nigeria</option>
+              <option value="america">America</option>
+              <option value="morocco">Morocco</option>
+              <option value="japan">Japan</option>
+              <option value="nertherlands">Nertherlands</option>
+            </select>
+          </div><br>
+
+          <div>
+            <label for="note">Feedback:</label>
+            <textarea id="note" name="note" rows="4" cols="30" placeholder="Feedback...">
+            </textarea>
+          </div><br>
+
+          <input type="submit" value="Submit" />
+        </form>
+      </section>
+    </main>
+
+    <footer>
+      <p>&copy; 2025 Chukwuma Henry Ikechukwu, Genesys Upskill</p>
+    </footer>
+  </body>
+</html>
